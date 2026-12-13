@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Areeba Malik | Software Engineering Student & AI/Data Enthusiast</title>
+    <!-- Linking external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern body typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER & NAVIGATION BAR
+         ========================================== -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Areeba Malik<span>.</span></a>
+            <nav class="navbar">
+                <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact" class="nav-contact-btn">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN CONTENT CONTAINER
+         ========================================== -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Welcome to my portfolio</span>
+                    <h1>Hi, I'm Areeba Malik</h1>
+                    <h2>Software Engineering Student | AI & Data Enthusiast</h2>
+                    <p class="hero-tagline">"Building intelligent solutions with software, data, and AI."</p>
+                    <p class="hero-description">
+                        I am developing my skills in software engineering, AI automation, data analytics, and LLM-based applications, combining strong core academic foundations with practical internship experience.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <!-- Profile picture positioned cleanly in the top right -->
+                <div class="hero-image-box">
+                    <img src="images/profile-placeholder.jpeg" alt="Areeba Malik" class="profile-top-right-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                    <p>Get to know my background, education, and passions</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-card">
+                        <h3>Background & Education</h3>
+                        <p>
+                            I am a 3rd-year <strong>BS Software Engineering</strong> student at the <strong>University of Engineering and Technology (UET) Taxila</strong> with a CGPA of <strong>3.78</strong>. Selected through ECAT merit, I have also received the Honhaar Scholarship and a laptop through the CM Laptop Scheme on merit.
+                        </p>
+                        
+                        <!-- Education Table with Light Blue Left Cells Requirement -->
+                        <h4 class="sub-heading">Academic Timeline</h4>
+                        <table class="education-table">
+                            <tr>
+                                <td class="highlight-cell">Matriculation</td>
+                                <td>Science Group &bull; High Honors</td>
+                            </tr>
+                            <tr>
+                                <td class="highlight-cell">FSc (Pre-Engineering)</td>
+                                <td>Intermediate &bull; Top Grades</td>
+                            </tr>
+                            <tr>
+                                <td class="highlight-cell">BS Software Engineering</td>
+                                <td>UET Taxila &bull; 3rd Year (CGPA: 3.78)</td>
+                            </tr>
+                        </table>
+
+                        <h4 class="sub-heading">Core Foundations</h4>
+                        <ul class="tag-list">
+                            <li>Programming</li>
+                            <li>Object-Oriented Programming</li>
+                            <li>Data Structures & Algorithms</li>
+                            <li>Database Management Systems</li>
+                            <li>Web Development</li>
+                            <li>Backend Development</li>
+                            <li>Artificial Intelligence</li>
+                            <li>Data Analytics</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-info-stack">
+                        <div class="info-card">
+                            <h4>Interests</h4>
+                            <p>Artificial Intelligence, LLM applications, AI Automation, Data Analytics, Backend development, AI Agents, RAG systems, Intelligent automation.</p>
+                        </div>
+                        <div class="info-card">
+                            <h4>Superpowers & Strengths</h4>
+                            <p>Problem solving, learning new technologies, logical thinking, team collaboration, building practical software projects, and passion for AI-powered automation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Technical Skills</h2>
+                    <p>Technologies and tools I work with</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Student Skill Card incorporating Class Selector, ID Selector, Border Radius, Background Color, and Hover Effect -->
+                    <div class="skill-card custom-card-class" id="primary-skill-card">
+                        <h3>Programming</h3>
+                        <ul class="skill-items">
+                            <li>C++</li>
+                            <li>Java</li>
+                            <li>Python</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>PHP</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Backend</h3>
+                        <ul class="skill-items">
+                            <li>FastAPI</li>
+                            <li>REST APIs</li>
+                            <li>Pydantic</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Databases</h3>
+                        <ul class="skill-items">
+                            <li>MySQL</li>
+                            <li>SQLite</li>
+                            <li>PostgreSQL</li>
+                            <li>Oracle</li>
+                            <li>Supabase</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>AI / Data</h3>
+                        <ul class="skill-items">
+                            <li>Generative AI</li>
+                            <li>LLMs</li>
+                            <li>AI Automation</li>
+                            <li>Data Analytics</li>
+                            <li>AI Agents</li>
+                            <li>RAG concepts</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Tools</h3>
+                        <ul class="skill-items">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>Docker</li>
+                            <li>n8n</li>
+                            <li>VS Code</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Experience & Internships</h2>
+                    <p>Practical exposure and hands-on professional work</p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Backend AI Engineer Intern</h3>
+                            <span class="company-name">FlyRank &bull; Remote</span>
+                            <p class="experience-desc">
+                                Gained practical internship-level experience working on backend architecture, API integrations, and data processing workflows.
+                            </p>
+                            <ul class="exp-highlights">
+                                <li>FastAPI & Backend API development</li>
+                                <li>SQLite & PostgreSQL database operations</li>
+                                <li>Docker containerization & Supabase integration</li>
+                                <li>Authentication, Web scraping, and Pydantic validation</li>
+                                <li>Usage metering, billing backend, webhooks, and API integrations</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>AI Automation Intern</h3>
+                            <span class="company-name">Optimus Automate</span>
+                            <p class="experience-desc">
+                                Focused on building intelligent AI automation solutions and streamlining digital workflows.
+                            </p>
+                            <ul class="exp-highlights">
+                                <li>Developed AI-powered email responder systems</li>
+                                <li>Built automated social media content and post generators</li>
+                                <li>Designed and implemented custom workflow automations</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Featured Projects</h2>
+                    <p>A selection of academic, data, and automation projects</p>
+                </div>
+
+                <div class="project-filters" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="filter-btn" data-filter="ai">AI &amp; Automation</button>
+                    <button type="button" class="filter-btn" data-filter="web">Web &amp; Data</button>
+                    <button type="button" class="filter-btn" data-filter="core">Core CS (C++ / Java)</button>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card" data-category="ai web">
+                        <div class="project-info">
+                            <span class="project-tag">Data / AI Application</span>
+                            <h3>Customer Feedback Analyzer</h3>
+                            <p>An application designed to analyze customer feedback data and extract useful business insights with an interactive interface.</p>
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Streamlit</span>
+                                <span>FastAPI</span>
+                                <span>Database</span>
+                            </div>
+                            <p class="project-note"><em>Demonstrates backend integration, data processing, and an interactive frontend.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div class="project-info">
+                            <span class="project-tag">Web & Database</span>
+                            <h3>University Course Registration System</h3>
+                            <p>A database/web-based academic project developed with teammates as part of Software Engineering coursework.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                            <p class="project-note"><em>Features student/teacher access, complete database design, ERD, relational model, and normalization.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="core">
+                        <div class="project-info">
+                            <span class="project-tag">Algorithms</span>
+                            <h3>Google Maps Navigation System</h3>
+                            <p>A Data Structures and Algorithms project implementing Dijkstra's Algorithm for calculating shortest navigation paths.</p>
+                            <div class="tech-stack">
+                                <span>C++</span>
+                                <span>DSA</span>
+                                <span>Graphs</span>
+                            </div>
+                            <p class="project-note"><em>Highlights graph algorithms and shortest-path calculation logic.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="core">
+                        <div class="project-info">
+                            <span class="project-tag">OOP / Java</span>
+                            <h3>Hotel Management System</h3>
+                            <p>An Object-Oriented Programming project focused on structured backend management and robust system architecture.</p>
+                            <div class="tech-stack">
+                                <span>Java</span>
+                                <span>OOP</span>
+                                <span>Design Patterns</span>
+                            </div>
+                            <p class="project-note"><em>Features comprehensive management functionality using core object-oriented principles.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="ai">
+                        <div class="project-info">
+                            <span class="project-tag">AI Automation</span>
+                            <h3>AI Email Responder</h3>
+                            <p>An automation tool engineered to parse incoming messages and generate smart automated email responses using AI APIs.</p>
+                            <div class="tech-stack">
+                                <span>AI</span>
+                                <span>Automation</span>
+                                <span>APIs</span>
+                            </div>
+                            <p class="project-note"><em>Streamlines communication workflows via intelligent text generation.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="ai">
+                        <div class="project-info">
+                            <span class="project-tag">Content Automation</span>
+                            <h3>Social Media Content Generator</h3>
+                            <p>An AI-powered tool workflow designed to assist in creating engaging social media posts rapidly.</p>
+                            <div class="tech-stack">
+                                <span>AI Automation</span>
+                                <span>Content Generation</span>
+                            </div>
+                            <p class="project-note"><em>Showcases automated content creation pipelines and workflow design.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="ai">
+                        <div class="project-info">
+                            <span class="project-tag">Workflow Automation</span>
+                            <h3>n8n Automation Workflows</h3>
+                            <p>Collection of experimental automation flows including Google Forms → Google Sheets conditional routing, job screening, and recommendations.</p>
+                            <div class="tech-stack">
+                                <span>n8n</span>
+                                <span>APIs</span>
+                                <span>AI Agents</span>
+                            </div>
+                            <p class="project-note"><em>Demonstrates deep interest in autonomous workflow architecture.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div class="project-info">
+                            <span class="project-tag">Hackathon Project</span>
+                            <h3>Bijli Update</h3>
+                            <p>A collaborative team-based project built during a GDG hackathon to deliver real-time electricity status and updates.</p>
+                            <div class="tech-stack">
+                                <span>Hackathon</span>
+                                <span>Teamwork</span>
+                                <span>Web App</span>
+                            </div>
+                            <p class="project-note"><em>Built under tight hackathon deadlines to solve community utility challenges.</em></p>
+                            <div class="project-links">
+                                <a href="[Your GitHub Link]" target="_blank" class="btn-sm btn-dark">GitHub</a>
+                                <a href="#" class="btn-sm btn-light">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING SECTION -->
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Freelance & Project Rates</h2>
+                    <p>Estimated student/beginner freelancer starting prices</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Basic Website</h3>
+                        <div class="price">Starting from $50</div>
+                        <p>Clean, responsive static websites built with semantic HTML and custom CSS for portfolio or business presence.</p>
+                        <a href="#contact" class="btn btn-outline-dark">Inquire Now</a>
+                    </div>
+
+                    <div class="pricing-card">
+                        <h3>Backend / API Project</h3>
+                        <div class="price">Starting from $75</div>
+                        <p>Robust backend endpoints, database integration, authentication, and RESTful routing using FastAPI or PHP/MySQL.</p>
+                        <a href="#contact" class="btn btn-outline-dark">Inquire Now</a>
+                    </div>
+
+                    <div class="pricing-card">
+                        <h3>AI Automation Workflow</h3>
+                        <div class="price">Starting from $100</div>
+                        <p>Custom n8n or Python automation pipelines connecting webhooks, forms, emails, and intelligent agent triggers.</p>
+                        <a href="#contact" class="btn btn-outline-dark">Inquire Now</a>
+                    </div>
+
+                    <div class="pricing-card">
+                        <h3>Data / AI Prototype</h3>
+                        <div class="price">Starting from $100</div>
+                        <p>Interactive prototypes utilizing Streamlit, basic LLM wrappers, feedback analytics, and custom data scripts.</p>
+                        <a href="#contact" class="btn btn-outline-dark">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Get In Touch</h2>
+                    <p>Let's collaborate or discuss opportunities</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info-card">
+                        <h3>Contact Information</h3>
+                        <p>I am always open to discussing software engineering projects, AI automation, or internship opportunities.</p>
+                        
+                        <div class="contact-details">
+                            <p><strong>Email:</strong> [Your Email]</p>
+                            <p><strong>Location:</strong> Taxila / Islamabad, Pakistan</p>
+                        </div>
+
+                        <div class="social-buttons">
+                            <a href="[Your GitHub Link]" target="_blank" class="btn btn-dark">GitHub</a>
+                            <a href="[Your LinkedIn Link]" target="_blank" class="btn btn-dark">LinkedIn</a>
+                            <a href="mailto:[Your Email]" class="btn btn-primary">Email Me</a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form" action="#" method="POST" novalidate>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <div id="form-status" class="form-status" aria-live="polite"></div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Areeba Malik. All Rights Reserved.</p>
+            <p class="footer-sub">BS Software Engineering Student &bull; UET Taxila</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
